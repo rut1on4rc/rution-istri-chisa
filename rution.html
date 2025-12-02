@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Produk</title>
+    <style>
+        /* General table styling */
+        table {
+            width: 800px; /* Adjust width as needed */
+            border-collapse: collapse; /* Merges cell borders */
+            border: 2px solid #333;
+            font-family: Arial, sans-serif;
+            margin: 20px auto; /* Center the table on the page */
+        }
+
+        /* Styling for the table caption/title */
+        caption {
+            font-size: 1.5em;
+            font-weight: bold;
+            padding: 10px;
+            background-color: #FFDAB9; /* Peach color */
+            border: 2px solid #333;
+            border-bottom: none;
+        }
+
+        /* General styling for all cells */
+        td {
+            border: 1px solid #333;
+            padding: 12px;
+            vertical-align: top; /* Aligns content to the top */
+        }
+
+        /* Specific styling for the cell with the image */
+        .image-cell {
+            background-color: #FFFACD; /* Lemon Chiffon (yellow) */
+            width: 220px;
+            text-align: center;
+            vertical-align: middle; /* Center the image vertically */
+        }
+        
+        .image-cell img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Styling for the green label cells */
+        .label-cell {
+            background-color: #2E8B57; /* Sea Green */
+            color: #000000; /* Black text as in the image */
+            font-weight: bold;
+            width: 150px;
+        }
+
+        /* Styling for the pink value cells */
+        .value-cell {
+            background-color: #FFB6C1; /* Light Pink */
+        }
+        
+        /* Styling for the bulleted list */
+        .value-cell ul {
+            margin: 0;
+            padding-left: 20px; /* Indent the list items */
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <caption>DAFTAR PRODUK</caption>
+        <tbody>
+            <tr>
+                <td rowspan="3" class="image-cell">
+                    <img src="https://pin.it/1X91ceT8Q"  alt="Pikachu">
+                </td>
+                <td class="label-cell">Nama Produk</td>
+                <td class="value-cell">Canon EOS M10 Kit EF-M 15-45mm</td>
+            </tr>
+            <tr>
+                <td class="label-cell">Harga</td>
+                <td class="value-cell">Rp 4,899,000</td>
+            </tr>
+            <tr>
+                <td class="label-cell">Fitur Produk</td>
+                <td class="value-cell">
+                    <ul>
+                        <li>Kamera mirrorless</li>
+                        <li>Efektifitas Piksel : 18 MP</li>
+                        <li>Tipe sensor : CMOS DIGIC 6</li>
+                        <li>Layar : 3.0 Inch</li>
+                        <li>Memiliki lampu flash dengan jarak jangkauan hingga 5 meter</li>
+                    </ul>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
